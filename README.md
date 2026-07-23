@@ -24,5 +24,5 @@ Backend Engineer focused on C#, .NET, REST API development, scalable backend sys
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/yenalyilmaz/)
-- [Email](mailto:yenalyilmaz97@gmail.com)
+- LinkedIn: [linkedin.com/in/yenalyilmaz](https://www.linkedin.com/in/yenalyilmaz/)
+- Email: [yenalyilmaz97@gmail.com](mailto:yenalyilmaz97@gmail.com)
